@@ -1,0 +1,127 @@
+/*Style de base pour la page*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; 
+    color: #333333;
+    max-width: 800px; 
+    margin: 20px auto; 
+    background-color: white; 
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1); /*ombre*/
+}
+
+/*Style de l'en-tête*/
+header {
+    background-color: rgb(35, 37, 84); 
+    color: white;
+    text-align: start; 
+    text-align: justify; 
+    padding: 20px;
+    border-radius: 8px;   
+}
+
+h2 {
+    width: 100%;
+    font-size: 28px;
+}
+
+.en-tete {
+    display: flex; /*aligner la photo et les infos */
+    align-items: center; 
+    gap: 25px; 
+}
+
+.photo {
+    width: 180px;
+    border-radius: 10%; 
+    border: 3px solid white;
+}
+
+/*Style des titres */
+h3 {
+    color: rgb(35, 37, 84);
+    border-bottom: 2px solid rgb(35, 37, 84); 
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+/*Les blocs*/
+.bloc {
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid rgb(35, 37, 84); 
+    transition: background-color 0.3s; /*Rend l'animation fluide*/
+}
+
+.bloc h4 {
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+/*Le fond change de couleur quand on passe la souris */
+.bloc:hover {
+    background-color: #e6e8ff; 
+}
+
+/*Liste des compétences*/
+.liste-competences {
+    line-height: 1.8; 
+}
+
+/*Liste des engagements*/
+.liste-engagements {
+    line-height: 1.8; 
+}
+
+/*Mise en page en deux colonnes, cote à cote */
+.deux-colonnes {
+    display: flex; 
+    gap: 40px; 
+    margin-top: 30px; 
+}
+.colonne-gauche {
+    width: 40%;
+}
+.colonne-droite {
+    width: 60%;
+}
+
+/*Adaptabilité mobile pour faire defiler vers le bas*/
+@media (max-width: 900px) {
+    /*On met le fond du cv en fond d'écran*/
+    body {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        border-radius: 0;
+        box-shadow: none; 
+    }
+
+    /*centrer la photo*/
+    .en-tete {
+        flex-direction: column;
+        text-align: center;
+        border-radius: 0;
+        padding: 20px 15px;
+    }
+    
+    .photo {
+        width: 150px; /*Photo plus petite*/
+    }
+
+    /*Empilement des colonnes*/
+    .deux-colonnes {
+        flex-direction: column; /*Empile la gauche au-dessus de la droite*/
+        gap: 20px; 
+        margin-top: 20px;
+    }
+
+    /*Les colonnes prennent tout l'écran*/
+    .colonne-gauche, .colonne-droite {
+        width: 100%;
+        padding: 0 15px; /*Marge sur les côtés pour la lisibilité*/
+        box-sizing: border-box;
+    }
+}
